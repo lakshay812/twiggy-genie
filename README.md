@@ -4,6 +4,13 @@ Order food from any MCP-capable AI assistant, or from Twiggy's own Genie chat.
 
 Twiggy Genie is an end-to-end food-ordering AI system built on the **Model Context Protocol (MCP)**. It pairs a **PostgreSQL/Prisma Commerce API**, a **Streamable HTTP MCP server** exposing 8 guarded tools, and a **Next.js Genie web app** powered by **Gemini 3.5 Flash-Lite**.
 
+## Live Deployment
+- **Web App (Vercel):** https://twiggy-genie-zeta-seven.vercel.app
+- **Commerce API (Render):** https://twiggy-genie-ihzb.onrender.com
+- **MCP Endpoint (Render):** https://twiggy-mcp-server-8p62.onrender.com/mcp
+
+> Note: Render free-tier services sleep when idle; the first request may take ~45–60 seconds to wake up.
+
 ## Requirements
 - Node.js 20+
 - npm 10+
