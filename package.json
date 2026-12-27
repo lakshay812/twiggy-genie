@@ -1,0 +1,17 @@
+{
+  "name": "twiggy-genie",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev:api": "npm run dev --workspace @twiggy/api",
+    "dev:mcp": "npm run dev --workspace @twiggy/mcp-server",
+    "dev:web": "npm run dev --workspace @twiggy/web",
+    "db:generate": "prisma generate",
+    "db:migrate": "prisma migrate dev",
+    "db:seed": "tsx prisma/seed.ts",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "dependencies": { "@prisma/client": "^6.19.0" },
+  "devDependencies": { "prisma": "^6.19.0", "tsx": "^4.20.6", "typescript": "^5.9.3" }
+}

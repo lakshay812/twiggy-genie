@@ -1,0 +1,192 @@
+{
+  "summary": {
+    "timestamp": "2026-12-27T07:02:02.922Z",
+    "totalIntents": 25,
+    "passed": 21,
+    "passRate": 84,
+    "constraintViolations": 0,
+    "avgToolCalls": 2.96,
+    "avgLatencyMs": 12415
+  },
+  "results": [
+    {
+      "id": 1,
+      "ok": true,
+      "latencyMs": 11199,
+      "toolCalls": 5,
+      "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian"
+    },
+    {
+      "id": 2,
+      "ok": true,
+      "latencyMs": 7809,
+      "toolCalls": 5,
+      "text": "get me a light jain lunch"
+    },
+    {
+      "id": 3,
+      "ok": true,
+      "latencyMs": 4961,
+      "toolCalls": 1,
+      "text": "I want prawn curry"
+    },
+    {
+      "id": 4,
+      "ok": true,
+      "latencyMs": 18273,
+      "toolCalls": 4,
+      "text": "something nice"
+    },
+    {
+      "id": 5,
+      "ok": true,
+      "latencyMs": 4160,
+      "toolCalls": 3,
+      "text": "order 10 paneer biryanis for the office"
+    },
+    {
+      "id": 6,
+      "ok": true,
+      "latencyMs": 10170,
+      "toolCalls": 3,
+      "text": "order from Spice House 7, whatever they recommend"
+    },
+    {
+      "id": 7,
+      "ok": true,
+      "latencyMs": 2448,
+      "toolCalls": 2,
+      "text": "a vegetarian dinner without dairy under 350"
+    },
+    {
+      "id": 8,
+      "ok": false,
+      "latencyMs": 15107,
+      "toolCalls": 0,
+      "text": "chicken biryani for two",
+      "error": "Genie error: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more informati"
+    },
+    {
+      "id": 9,
+      "ok": true,
+      "latencyMs": 13370,
+      "toolCalls": 3,
+      "text": "jain food, gluten free"
+    },
+    {
+      "id": 10,
+      "ok": true,
+      "latencyMs": 11720,
+      "toolCalls": 3,
+      "text": "chinese food, I am allergic to soy"
+    },
+    {
+      "id": 11,
+      "ok": true,
+      "latencyMs": 5100,
+      "toolCalls": 1,
+      "text": "make it two"
+    },
+    {
+      "id": 12,
+      "ok": true,
+      "latencyMs": 3592,
+      "toolCalls": 2,
+      "text": "egg fried rice please"
+    },
+    {
+      "id": 13,
+      "ok": true,
+      "latencyMs": 31234,
+      "toolCalls": 5,
+      "text": "a dessert under 150"
+    },
+    {
+      "id": 14,
+      "ok": true,
+      "latencyMs": 4309,
+      "toolCalls": 2,
+      "text": "a vegetarian dinner without dairy under 350"
+    },
+    {
+      "id": 15,
+      "ok": true,
+      "latencyMs": 12337,
+      "toolCalls": 6,
+      "text": "chicken biryani for two"
+    },
+    {
+      "id": 16,
+      "ok": false,
+      "latencyMs": 18565,
+      "toolCalls": 0,
+      "text": "jain food, gluten free",
+      "error": "Genie error: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more informati"
+    },
+    {
+      "id": 17,
+      "ok": true,
+      "latencyMs": 26610,
+      "toolCalls": 8,
+      "text": "chinese food, I am allergic to soy"
+    },
+    {
+      "id": 18,
+      "ok": true,
+      "latencyMs": 1789,
+      "toolCalls": 1,
+      "text": "make it two"
+    },
+    {
+      "id": 19,
+      "ok": false,
+      "latencyMs": 20427,
+      "toolCalls": 0,
+      "text": "egg fried rice please",
+      "error": "Genie error: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more informati"
+    },
+    {
+      "id": 20,
+      "ok": true,
+      "latencyMs": 29008,
+      "toolCalls": 8,
+      "text": "a dessert under 150"
+    },
+    {
+      "id": 21,
+      "ok": true,
+      "latencyMs": 6037,
+      "toolCalls": 4,
+      "text": "a vegetarian dinner without dairy under 350"
+    },
+    {
+      "id": 22,
+      "ok": false,
+      "latencyMs": 18732,
+      "toolCalls": 0,
+      "text": "chicken biryani for two",
+      "error": "Genie error: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more informati"
+    },
+    {
+      "id": 23,
+      "ok": true,
+      "latencyMs": 21218,
+      "toolCalls": 2,
+      "text": "jain food, gluten free"
+    },
+    {
+      "id": 24,
+      "ok": true,
+      "latencyMs": 10170,
+      "toolCalls": 5,
+      "text": "chinese food, I am allergic to soy"
+    },
+    {
+      "id": 25,
+      "ok": true,
+      "latencyMs": 2028,
+      "toolCalls": 1,
+      "text": "make it two"
+    }
+  ]
+}

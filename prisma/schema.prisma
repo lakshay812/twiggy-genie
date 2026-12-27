@@ -1,0 +1,107 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id            String              @id @default(uuid())
+  name          String?
+  email         String?             @unique
+  passwordHash  String?
+  profile       UserProfile?
+  cart          Cart?
+  orders        Order[]
+  confirmations OrderConfirmation[]
+  createdAt     DateTime            @default(now())
+}
+
+model UserProfile {
+  id        String   @id @default(uuid())
+  userId    String   @unique
+  diet      String
+  allergens String[]
+  city      String
+  budget    Int      @default(500)
+  address   String?
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Restaurant {
+  id          String  @id
+  name        String
+  city        String
+  cuisine     String
+  description String  @db.Text
+  lat         Float
+  lng         Float
+  rating      Float
+  openHours   String
+  isOpen      Boolean
+  priceBand   Int
+  dishes      Dish[]
+}
+
+model Dish {
+  id           String     @id
+  restaurantId String
+  name         String
+  vegType      String
+  jainFriendly Boolean
+  spiceLevel   Int
+  allergens    String[]
+  price        Int
+  prepMinutes  Int
+  rating       Float
+  restaurant   Restaurant @relation(fields: [restaurantId], references: [id])
+  cartItems    CartItem[]
+}
+
+model Cart {
+  id        String     @id @default(uuid())
+  userId    String     @unique
+  user      User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  items     CartItem[]
+  updatedAt DateTime   @updatedAt
+}
+
+model CartItem {
+  id       String @id @default(uuid())
+  cartId   String
+  dishId   String
+  quantity Int
+  cart     Cart   @relation(fields: [cartId], references: [id], onDelete: Cascade)
+  dish     Dish   @relation(fields: [dishId], references: [id])
+
+  @@unique([cartId, dishId])
+}
+
+model OrderConfirmation {
+  id           String   @id @default(uuid())
+  userId       String
+  restaurantId String
+  total        Int
+  etaMinutes   Int
+  items        Json
+  used         Boolean  @default(false)
+  expiresAt    DateTime
+  createdAt    DateTime @default(now())
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Order {
+  id             String   @id @default(uuid())
+  userId         String
+  restaurantId   String
+  status         String
+  total          Int
+  etaMinutes     Int      @default(30)
+  items          Json
+  confirmationId String?  @unique
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+  user           User     @relation(fields: [userId], references: [id])
+}
